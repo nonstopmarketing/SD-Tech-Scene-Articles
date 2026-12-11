@@ -1,0 +1,82 @@
+---
+title: "Inside San Diego’s Defense Tech Meetup"
+event_date: 2026-12-11
+publication_date: null
+status: draft
+slug: san-diego-defense-tech-meetup
+seo_title: "San Diego Defense Tech Meetup and Networking Community"
+meta_description: "Discover San Diego’s Defense Tech Meetup, where aerospace founders, engineers, investors and industry professionals connect over coffee and startup presentations."
+focus_keyphrase: San Diego Defense Tech Meetup
+category: Startup Community
+tags: [Defense Tech, Aerospace, Networking, San Diego Startups, Ansir Innovation Center, Deep Tech]
+featured_image: ./2026-12-11-defense-tech-meetup.png
+featured_image_alt: Artistic group portrait of attendees at the San Diego Defense Tech Meetup at Ansir Innovation Center
+featured_image_credit: AI-assisted artistic adaptation of an event photograph
+---
+
+# Inside San Diego’s Defense Tech Meetup
+
+San Diego's defense technology community brings together an interesting mix of entrepreneurs, engineers, military professionals, investors and people building the next generation of aerospace and industrial technology. One of the easiest ways to get to know this ecosystem is to attend the SD Defense Tech Meetup.
+
+The December 11, 2026 gathering at Ansir Innovation Center in Kearny Mesa brought together 36 attendees for a morning of coffee, introductions, presentations and conversations. It offered a useful snapshot of what makes this recurring meetup worth attending.
+
+## A networking format that actually works
+
+The meetup begins with informal conversations over coffee. At the December event, doors opened at 8:30 AM, followed by a round of introductions at 9 AM. The published agenda included three short startup pitches, with open networking continuing until 11:30 AM.
+
+The introductions are particularly useful. Instead of spending the entire morning trying to figure out who is in the room, attendees get an opportunity to learn about one another's backgrounds, interests and areas of expertise.
+
+Short presentations provide additional conversation starters without taking over the entire event. The remaining time is available for more focused discussions and follow-up introductions.
+
+## Who is in the room?
+
+The December gathering illustrated the breadth of San Diego's technology ecosystem. Backgrounds and areas of interest included:
+
+- Aerospace engineering and aircraft technology
+- Artificial intelligence and industrial process automation
+- Aviation maintenance and software development
+- Testing, training and technical education
+- International business development and market expansion
+- Intellectual property and patent law
+- Military veterans and experienced defense industry professionals
+
+The organizer also welcomes early-stage investors, industry end users and technical innovators. You do not need to be an established defense contractor to benefit from the conversations. Many of the skills and technologies represented have applications across commercial industries as well.
+
+## A look at the presentations and discussion topics
+
+The December session included an overview of the regional defense innovation ecosystem, with discussion of industry organizations, government innovation programs and resources available to entrepreneurs.
+
+Another presentation highlighted Ansir Innovation Center and its coworking, hardware lab and AI computing initiatives. The discussion illustrated the importance of physical spaces where software developers and hardware entrepreneurs can meet and collaborate.
+
+A conference preview introduced the concept of bringing military stakeholders, industry innovators and funding organizations together around shared challenges.
+
+Attendee introductions also touched on AI-assisted process documentation, industrial AI adoption, aviation maintenance intelligence and international business development. These examples show the variety of technologies and business challenges represented at the meetup.
+
+## Finding your way into the defense technology ecosystem
+
+For founders entering this sector, knowing where to begin can be a challenge. The meetup provides a starting point for discovering organizations, learning industry terminology and meeting people with relevant experience.
+
+Resources discussed during the December session included the [San Diego Military Advisory Council](https://sdmac.org/), the National Defense Industrial Association, the startBlue accelerator and the APEX Accelerator network.
+
+These organizations represent different parts of the ecosystem, from industry networking and ocean technology entrepreneurship to assistance navigating government contracting.
+
+## How to get more out of your next meetup
+
+Come prepared with a short introduction explaining what you do, what you are exploring and the kinds of people you would like to meet.
+
+Listen carefully during the introductions and make a note of two or three people you would like to speak with afterward. Ask questions, exchange contact information when appropriate and follow up after the event.
+
+You do not need to arrive with a pitch deck or a fully developed product. A clear explanation of your interests and a willingness to learn can be enough to start a productive conversation.
+
+## Attend the next SD Defense Tech Meetup
+
+The SD Defense Tech Meetup is a recurring gathering for people interested in aerospace, defense technology and the broader hard-tech ecosystem.
+
+The December 2026 event took place at Ansir Innovation Center, 7670 Opportunity Road, Suite 255, San Diego, CA 92111. Check the organizer's listings for future dates, locations and registration details.
+
+- [SD Defense Tech organizer page on Eventship](https://eventship.com/host/sd-defense-tech)
+- [December 11 event listing](https://eventship.com/event/sd-defense-tech-meetup-7)
+- [Startup San Diego event listing](https://startupsd.org/event/sd-defense-tech-meetup-4/)
+- [SD Tech Scene community events](https://sdtechscene.org/)
+
+Whether you are building a company, exploring a career transition or simply interested in learning more about the region's technology ecosystem, getting out and meeting the people involved is a worthwhile first step.
