@@ -9,9 +9,9 @@ meta_description: "Discover San Diego’s Defense Tech Meetup, where aerospace f
 focus_keyphrase: San Diego Defense Tech Meetup
 category: Startup Community
 tags: [Defense Tech, Aerospace, Networking, San Diego Startups, Ansir Innovation Center, Deep Tech]
-featured_image: ./2026-12-11-defense-tech-meetup.png
-featured_image_alt: Artistic group portrait of attendees at the San Diego Defense Tech Meetup at Ansir Innovation Center
-featured_image_credit: AI-assisted artistic adaptation of an event photograph
+featured_image: ./2026-12-11-defense-tech-meetup.jpg
+featured_image_alt: Group photograph of attendees at the San Diego Defense Tech Meetup at Ansir Innovation Center
+featured_image_credit: Original event photograph supplied by Phelan Riessen
 ---
 
 # Inside San Diego’s Defense Tech Meetup
