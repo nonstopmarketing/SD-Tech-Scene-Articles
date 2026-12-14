@@ -1,8 +1,8 @@
 ---
 title: "Inside San Diego’s Defense Tech Meetup"
 event_date: 2026-12-11
-publication_date: null
-status: draft
+publication_date: 2026-12-14
+status: published
 slug: san-diego-defense-tech-meetup
 seo_title: "San Diego Defense Tech Meetup and Networking Community"
 meta_description: "Discover San Diego’s Defense Tech Meetup, where aerospace founders, engineers, investors and industry professionals connect over coffee and startup presentations."
