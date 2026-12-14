@@ -52,9 +52,9 @@ The San Diego Military Advisory Council (SDMAC), National Defense Industrial Ass
 
 The discussion extended beyond traditional defense contractors to ocean technology and entrepreneurship. The startBlue accelerator, blue-tech networking gatherings and APEX Accelerators were highlighted as resources for founders exploring new markets or navigating government contracting.
 
-### TEPCON and connecting industry with government needs
+### TEVCON and connecting industry with government needs
 
-A conference presentation previewed TEPCON, a three-day gathering planned for Broadway Pier in San Diego. The proposed format was particularly interesting because it starts with the needs of government and military stakeholders rather than with a conventional exhibition of products.
+A conference presentation previewed [TEVCON(https://eventship.com/event/tevcon-2027)] a three-day gathering planned for Broadway Pier in San Diego. The proposed format was particularly interesting because it starts with the needs of government and military stakeholders rather than with a conventional exhibition of products.
 
 The first day was described as an opportunity for military leaders to explain their challenges. The second would give industry participants an opportunity to present potential solutions. The third would focus on funding, bringing together government innovation programs, economic development organizations and private investors.
 
@@ -86,11 +86,8 @@ You do not need to arrive with a pitch deck or a fully developed product. A clea
 
 The SD Defense Tech Meetup is a recurring gathering for people interested in aerospace, defense technology and the broader hard-tech ecosystem.
 
-The December 2026 event took place at Ansir Innovation Center, 7670 Opportunity Road, Suite 255, San Diego, CA 92111. Check the organizer's listings for future dates, locations and registration details.
+The December 2026 event took place at Ansir Innovation Center. Check the organizer's listings for future dates, locations and registration details.
 
 - [SD Defense Tech organizer page on Eventship](https://eventship.com/host/sd-defense-tech)
-- [December 11 event listing](https://eventship.com/event/sd-defense-tech-meetup-7)
-- [Startup San Diego event listing](https://startupsd.org/event/sd-defense-tech-meetup-4/)
-- [SD Tech Scene community events](https://sdtechscene.org/)
 
 Whether you are building a company, exploring a career transition or simply interested in learning more about the region's technology ecosystem, getting out and meeting the people involved is a worthwhile first step.
