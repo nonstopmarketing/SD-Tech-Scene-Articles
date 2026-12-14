@@ -42,15 +42,29 @@ The December gathering illustrated the breadth of San Diego's technology ecosyst
 
 The organizer also welcomes early-stage investors, industry end users and technical innovators. You do not need to be an established defense contractor to benefit from the conversations. Many of the skills and technologies represented have applications across commercial industries as well.
 
-## A look at the presentations and discussion topics
+## A closer look at the presentations
 
-The December session included an overview of the regional defense innovation ecosystem, with discussion of industry organizations, government innovation programs and resources available to entrepreneurs.
+### San Diego's defense innovation ecosystem
 
-Another presentation highlighted Ansir Innovation Center and its coworking, hardware lab and AI computing initiatives. The discussion illustrated the importance of physical spaces where software developers and hardware entrepreneurs can meet and collaborate.
+The opening ecosystem overview gave attendees a practical introduction to the organizations connecting government, industry and entrepreneurs in the region. The discussion highlighted the local presence of the Defense Innovation Unit and Navy and Marine Corps acquisition organizations, alongside industry associations that help businesses build relationships.
 
-A conference preview introduced the concept of bringing military stakeholders, industry innovators and funding organizations together around shared challenges.
+The San Diego Military Advisory Council (SDMAC), National Defense Industrial Association (NDIA) and other industry networking organizations were discussed as ways to stay connected. SDMAC's Defense Ecosystem Report and Defense Innovation Roadmap were highlighted as resources for understanding the regional landscape. Its Landing Zone initiative was also mentioned as an example of connecting military veterans with civilian employment opportunities.
 
-Attendee introductions also touched on AI-assisted process documentation, industrial AI adoption, aviation maintenance intelligence and international business development. These examples show the variety of technologies and business challenges represented at the meetup.
+The discussion extended beyond traditional defense contractors to ocean technology and entrepreneurship. The startBlue accelerator, blue-tech networking gatherings and APEX Accelerators were highlighted as resources for founders exploring new markets or navigating government contracting.
+
+### TEPCON and connecting industry with government needs
+
+A conference presentation previewed TEPCON, a three-day gathering planned for Broadway Pier in San Diego. The proposed format was particularly interesting because it starts with the needs of government and military stakeholders rather than with a conventional exhibition of products.
+
+The first day was described as an opportunity for military leaders to explain their challenges. The second would give industry participants an opportunity to present potential solutions. The third would focus on funding, bringing together government innovation programs, economic development organizations and private investors.
+
+The presenter also discussed international participation and opportunities for startups and students to engage with the broader ecosystem. For entrepreneurs, the key takeaway was the value of understanding customer needs and funding pathways before developing a market strategy.
+
+### A look at the host venue
+
+Attendees also heard about Ansir Innovation Center's coworking and event facilities, hardware labs and AI inference lab, along with plans for additional computing infrastructure and startup support programs. The venue illustrates how shared physical spaces can help software and hardware entrepreneurs connect.
+
+Attendee introductions touched on AI-assisted process documentation, industrial AI adoption, aviation maintenance intelligence and international business development. These examples show the variety of technologies and business challenges represented at the meetup.
 
 ## Finding your way into the defense technology ecosystem
 
