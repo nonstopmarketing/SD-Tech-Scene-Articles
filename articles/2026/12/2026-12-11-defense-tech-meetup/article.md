@@ -54,7 +54,7 @@ The discussion extended beyond traditional defense contractors to ocean technolo
 
 ### TEVCON and connecting industry with government needs
 
-A conference presentation previewed [TEVCON(https://eventship.com/event/tevcon-2027)] a three-day gathering planned for Broadway Pier in San Diego. The proposed format was particularly interesting because it starts with the needs of government and military stakeholders rather than with a conventional exhibition of products.
+A conference presentation previewed [TEVCON](https://eventship.com/event/tevcon-2027), a three-day gathering planned for Broadway Pier in San Diego. The proposed format was particularly interesting because it starts with the needs of government and military stakeholders rather than with a conventional exhibition of products.
 
 The first day was described as an opportunity for military leaders to explain their challenges. The second would give industry participants an opportunity to present potential solutions. The third would focus on funding, bringing together government innovation programs, economic development organizations and private investors.
 
