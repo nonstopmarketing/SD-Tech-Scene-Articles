@@ -1,8 +1,8 @@
 ---
 title: "Why San Diego Founders Are Building Together at Startup Quarters"
 event_date: 2026-12-09
-publication_date: null
-status: draft
+publication_date: 2026-12-14
+status: published
 slug: startup-quarters-san-diego-founder-mastermind
 seo_title: "Startup Quarters San Diego Founder Mastermind Group"
 meta_description: "Join Startup Quarters every Wednesday in San Diego to validate ideas, solve business challenges, collaborate, and grow alongside fellow entrepreneurs."
